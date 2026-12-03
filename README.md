@@ -14,7 +14,7 @@ Based on the [Jam with AI roadmap](https://www.youtube.com/watch?v=MTt0CeDNvKE),
 
 ## Roadmap
 **Weeks 1 to 4: Python foundations and Project 1**
-- [ ] Week 1: Python basics, uv, Git and GitHub
+- [X] Week 1: Python basics, uv, Git and GitHub
 - [ ] Week 2: Classes, modules, files and error handling
 - [ ] Week 3: pandas, HTTP and JSON, first LLM API call (Project 1 starts)
 - [ ] Week 4: Testing with pytest (Project 1 done)
