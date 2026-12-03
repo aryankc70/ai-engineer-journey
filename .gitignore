@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+*.code-workspace
+
+# Secrets (API keys)
+.env
