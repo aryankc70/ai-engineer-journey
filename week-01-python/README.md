@@ -26,7 +26,7 @@ This was my first week writing Python. I set up my tools, then worked through th
 | 9 | [09_dictionaries.py](09_dictionaries.py) | Key-value pairs, `.get()`, nested dictionaries |
 | 10 | [10_tuples.py](10_tuples.py) | Immutable sequences and unpacking |
 | 11 | [11_sets.py](11_sets.py) | Unique values and fast membership checks |
-| 12 | [13_functions.py](13_functions.py) | Defining functions, parameters, `return` |
+| 12 | [13_functions.py](12_functions.py) | Defining functions, parameters, `return` |
 
 ## Mini projects
 Three small programs in [projects/](projects/) that use everything from this week together.
