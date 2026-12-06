@@ -26,6 +26,16 @@ This was my first week writing Python. I set up my tools, then worked through th
 | 9 | [09_dictionaries.py](09_dictionaries.py) | Key-value pairs, `.get()`, nested dictionaries |
 | 10 | [10_tuples.py](10_tuples.py) | Immutable sequences and unpacking |
 | 11 | [11_sets.py](11_sets.py) | Unique values and fast membership checks |
+| 12 | [13_functions.py](13_functions.py) | Defining functions, parameters, `return` |
+
+## Mini projects
+Three small programs in [projects/](projects/) that use everything from this week together.
+
+| Project | What it does |
+|---------|--------------|
+| [expense.py](projects/expense.py) | Expense tracker with a menu: add expenses, see total spent, spending by category, and the biggest expense. Rejects negative or non-number amounts. |
+| [word_stats.py](projects/word_stats.py) | Analyzes a paragraph: counts words and sentences, finds the 5 most common words (skipping filler words) and the longest word. |
+| [quiz.py](projects/quiz.py) | Multiple-choice quiz that shuffles 5 questions, keeps score, gives a grade, and lets you play again. |
 
 ## Key takeaways
 - **Indentation is part of Python's syntax.** Python uses 4 spaces where other languages use `{}`. Wrong indentation means the code won't run.
@@ -38,9 +48,12 @@ This was my first week writing Python. I set up my tools, then worked through th
   - Dictionary: look things up by a key
   - Tuple: fixed data that shouldn't change
   - Set: only unique items, and fast `in` checks
+- **Functions let me write logic once and reuse it.** `return` hands a value back; `print()` only shows it.
+- **`try` / `except ValueError` catches bad input** instead of letting the program crash.
 - **`dict.get()` is safer than `dict["key"]`.** It returns `None` or a default instead of crashing when the key is missing.
 
 ## What broke
+- In `expense.py`, I checked for an empty list with `len(item_list) < 0`, which is never true. Showing the summary with no expenses crashed. The fix is `if not item_list:`.
 - In `04_operators.py`, I wrote `score = score + 10` before `score` existed. Running the file would stop with a `NameError`, so I added `score = 0` first. A variable has to be given a value before you can use it.
 
 ## How to run
@@ -48,9 +61,10 @@ From the repo root:
 
 ```bash
 uv run python week-01-python/01_hello.py
+uv run python week-01-python/projects/quiz.py
 ```
 
-`06_if_statements.py` asks you to type answers in the terminal.
+`06_if_statements.py` and the mini projects ask you to type answers in the terminal.
 
 ## Next week
 Week 2: classes, modules, working with files, and error handling.
