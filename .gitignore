@@ -18,3 +18,7 @@ wheels/
 
 # Secrets (API keys)
 .env
+
+# Generated data
+week-*/data/
+week-*/data of */
