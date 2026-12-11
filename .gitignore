@@ -1,5 +1,7 @@
 # Python-generated files
 __pycache__/
+output/
+data/
 *.py[oc]
 build/
 dist/
